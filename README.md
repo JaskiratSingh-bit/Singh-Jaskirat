@@ -8,18 +8,17 @@ I love exploring **modern programming**, **Sharing exercises, projects & learnin
 
 ---
 
-### 🛠️ Languages & Tools
-**Languages:**  
-![C](https://img.shields.io/badge/C-0078D7?style=flat&logo=c) 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python) 
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java) 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js) 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react) 
-![Assembly](https://img.shields.io/badge/Assembly-999?style=flat) 
-![Matlab](https://img.shields.io/badge/Matlab-0076A8?style=flat&logo=matlab) 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql) 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5) 
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3)
+### 🛠️ Languages
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/assembly/assembly-original.svg" alt="Assembly" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="Matlab" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="30" height="30"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="30" height="30"/>
 
 **Tools / IDEs:**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux) 
