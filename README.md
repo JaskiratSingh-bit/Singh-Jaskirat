@@ -8,20 +8,12 @@ I love exploring **modern programming**, **Sharing exercises, projects & learnin
 
 ---
 
-### 🛠️ Languages
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="30" height="30"/>  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="Matlab" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="30" height="30"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="30" height="30"/>
-![Assembly](https://img.shields.io/badge/Assembly-999?style=flat)
+### 🍳 Skills & Tools:
 
-**Tools / IDEs:**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux) 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash) 
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=flat&logo=visual-studio-code) 
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat&logo=visual-studio) 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat&logo=intellij-idea&logoColor=white) 
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=green) 
-![CLion](https://img.shields.io/badge/CLion-000000?style=flat&logo=clion&logoColor=red) 
-![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=flat&logo=jetbrains&logoColor=blue) 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git) 
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown)
+| **Languages** | [![Languages](https://skillicons.dev/icons?i=c,java,html,css,js,python,matlab)](https://skillicons.dev) &nbsp; <img src="https://img.shields.io/badge/Assembly-000000?style=flat-square&logo=assembly&logoColor=white" height="24" alt="Assembly"> &nbsp; <img src="https://img.shields.io/badge/SQL-00758f?style=flat-square&logo=mysql&logoColor=white" height="24" alt="SQL"> &nbsp; <img src="https://img.shields.io/badge/VBA-217346?style=flat-square&logo=microsoft-excel&logoColor=white" height="24" alt="VBA"> |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Tools**     | [![Tools](https://skillicons.dev/icons?i=linux,bash,git,vscode,androidstudio,clion,idea,pycharm,md,notion,ps)](https://skillicons.dev) &nbsp; <img src="https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26?style=flat-square&logo=adobecreativecloud&logoColor=white" height="24" alt="Adobe Creative Cloud"> |
+
+<!-- Icons: skillicons.dev + Shields.io flat-square style for Assembly, SQL, VBA and Adobe Creative Cloud -->
 
 ---
